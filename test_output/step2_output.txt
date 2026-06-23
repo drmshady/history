@@ -1,0 +1,32 @@
+W0000 00:00:1771367189.968264   46040 face_landmarker_graph.cc:180] Sets FaceBlendshapesGraph acceleration to xnnpack by default.
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+W0000 00:00:1771367189.972940   29944 inference_feedback_manager.cc:121] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1771367189.980180   29944 inference_feedback_manager.cc:121] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+=== STEP 2: Landmark Detection (MediaPipe Face Mesh) ===
+
+Detecting face landmarks on first 5 images...
+
+  20260213_111335.jpg: 478 landmarks detected
+  20260213_111337.jpg: 478 landmarks detected
+  20260213_111338.jpg: 478 landmarks detected
+  20260213_111339.jpg: 478 landmarks detected
+  20260213_111340.jpg: 478 landmarks detected
+
+Named landmark coordinates (from first image):
+  left_iris_center          (idx 468): x=0.3947  y=0.5307  z=0.0011
+  right_iris_center         (idx 473): x=0.5683  y=0.5288  z=-0.0004
+  left_eye_inner            (idx 133): x=0.4368  y=0.5351  z=0.0042
+  right_eye_inner           (idx 362): x=0.5271  y=0.5343  z=0.0017
+  left_eye_outer            (idx  33): x=0.3595  y=0.5301  z=0.0196
+  right_eye_outer           (idx 263): x=0.6030  y=0.5271  z=0.0141
+  nose_tip                  (idx   1): x=0.4868  y=0.6282  z=-0.0881
+  nose_left                 (idx  79): x=0.4505  y=0.6250  z=-0.0616
+  nose_right                (idx 309): x=0.5228  y=0.6232  z=-0.0629
+  mouth_left                (idx  61): x=0.4166  y=0.6881  z=0.0214
+  mouth_right               (idx 291): x=0.5600  y=0.6852  z=0.0185
+  left_cheek                (idx 234): x=0.3034  y=0.5670  z=0.1753
+  right_cheek               (idx 454): x=0.6645  y=0.5605  z=0.1671
+
+Total landmarks: 478
+
+STATUS: PASS

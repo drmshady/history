@@ -1,0 +1,12 @@
+{
+  "id": "1fb733f4-ba51-4a16-9530-f288e49a2c8d",
+  "name": "test_pipeline",
+  "version": "1.0",
+  "created_at": "2026-02-19T10:24:44.192815",
+  "modified_at": "2026-02-19T10:24:44.194640",
+  "project_dir": "test_output\\projects\\1fb733f4-ba51-4a16-9530-f288e49a2c8d",
+  "datasets": {},
+  "scale_calibration": null,
+  "current_result": {},
+  "previous_result": {}
+}

@@ -1,0 +1,31 @@
+W0000 00:00:1771368537.754599   36784 face_landmarker_graph.cc:180] Sets FaceBlendshapesGraph acceleration to xnnpack by default.
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+W0000 00:00:1771368537.759465   38192 inference_feedback_manager.cc:121] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1771368537.767006   48000 inference_feedback_manager.cc:121] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+=== STEP 3: Scale Calculation (Anatomical Landmarks) ===
+
+Population-average reference measurements:
+  ipd                      : 62.5 mm  (landmarks 468 <-> 473)
+  intercanthal             : 35.5 mm  (landmarks 133 <-> 362)
+  nose_width               : 30.0 mm  (landmarks 79 <-> 309)
+  mouth_width              : 50.0 mm  (landmarks 61 <-> 291)
+  bizygomatic              : 135.0 mm  (landmarks 234 <-> 454)
+
+Detected landmark distances (normalized coords):
+  ipd                      : dist=0.173641  ref=62.5mm  ratio=359.94
+  intercanthal             : dist=0.090416  ref=35.5mm  ratio=392.63
+  nose_width               : dist=0.072384  ref=30.0mm  ratio=414.45
+  mouth_width              : dist=0.143416  ref=50.0mm  ratio=348.64
+  bizygomatic              : dist=0.361245  ref=135.0mm  ratio=373.71
+
+Scale calculation result:
+  Method:          auto_landmark
+  Landmark used:   bizygomatic
+  Scale factor:    373.707846
+  Confidence:      1.00
+
+What this means:
+  1 unit in Meshroom output = 373.71 mm in real world
+  Multiply all mesh coordinates by 373.71 to get mm scale
+
+STATUS: PASS

@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "face-3d-reconstruction"
+version = "0.1.0"
+description = "Desktop application for face 3D reconstruction from photogrammetry data using AliceVision"
+requires-python = ">=3.10"
+dependencies = [
+    "PySide6>=6.5",
+    "pyvista>=0.42",
+    "pyvistaqt>=0.11",
+    "vtk>=9.2",
+    "trimesh>=4.0",
+    "open3d>=0.17",
+    "mediapipe>=0.10",
+    "opencv-python>=4.8",
+    "pydantic>=2.0",
+    "numpy>=1.24",
+    "Pillow>=10.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+    "mypy>=1.0",
+]
+
+[project.scripts]
+face3d = "src.main:main"
+
+[tool.setuptools.packages.find]
+include = ["src*"]
+
+[tool.mypy]
+python_version = "3.10"
+strict = true
+warn_return_any = true
+warn_unused_configs = true
+mypy_path = "."
+packages = ["src"]

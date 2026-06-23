@@ -1,0 +1,33 @@
+Running Meshroom: E:\new_scan\vendor\meshroom\meshroom_batch.exe --input images --output test_output\step9_meshroom --forceCompute --pipeline photogrammetryDraft --paramOverrides StructureFromMotion:useAutoTransform=False
+=== STEP 9: Meshroom Reconstruction (DRAFT) ===
+
+Command: E:\new_scan\vendor\meshroom\meshroom_batch.exe --input images --output test_output\step9_meshroom --forceCompute --pipeline photogrammetryDraft --paramOverrides StructureFromMotion:useAutoTransform=False
+
+Input:  images (31 images)
+Output: test_output\step9_meshroom
+Preset: draft
+
+Running pipeline... (this takes ~2 minutes)
+
+  Stage: CameraInit
+  Stage: StructureFromMotion
+  Stage: FeatureExtraction
+  Stage: ImageMatching
+  Stage: FeatureMatching
+  Stage: PrepareDenseScene
+  Stage: Meshing
+  Stage: MeshFiltering
+  Stage: Texturing
+  Stage: Publish
+
+Pipeline completed in 157.2s
+Stages completed: 10
+Output mesh: test_output\step9_meshroom\texturedMesh.obj
+Mesh size: 181.3 KB
+
+Output files:
+  texture_1001.exr               5350.8 KB
+  texturedMesh.mtl               0.2 KB
+  texturedMesh.obj               181.3 KB
+
+STATUS: PASS

@@ -1,0 +1,23 @@
+=== STEP 6: Meshroom Wrapper (Build Command) ===
+
+  Binary found:  E:\new_scan\vendor\meshroom\meshroom_batch.exe
+  Exists:        True
+  Size:          17 KB
+
+  Built command (DRAFT):
+
+    [0] E:\new_scan\vendor\meshroom\meshroom_batch.exe
+    [1] --input
+    [2] e:\new_scan\images
+    [3] --output
+    [4] e:\new_scan\test_output\meshroom_output
+    [5] --forceCompute
+    [6] --pipeline
+    [7] photogrammetryDraft
+    [8] --paramOverrides
+    [9] StructureFromMotion:useAutoTransform=False
+
+  Full command line:
+    E:\new_scan\vendor\meshroom\meshroom_batch.exe --input e:\new_scan\images --output e:\new_scan\test_output\meshroom_output --forceCompute --pipeline photogrammetryDraft --paramOverrides StructureFromMotion:useAutoTransform=False
+
+STATUS: PASS

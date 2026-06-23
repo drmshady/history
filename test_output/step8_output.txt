@@ -1,0 +1,16 @@
+=== STEP 8: Input File Hashing ===
+
+Individual image hashes (SHA-256):
+  20260213_111335.jpg: a7c9ffbfdb8feca29d9408e19e45da50a804ea95937882aab57cf9d43cb09c66
+  20260213_111337.jpg: a1ec20ba631cbd7bb1ffa6f1fa1c0f853334c8e19912690ec3c3275f471fcc69
+  20260213_111338.jpg: 3c84052c5d91a74263387753835b0f169c4fbd47865234e462ab183a45dfa1ea
+  20260213_111339.jpg: 3865fc39e8f6cdefdbd7432829ce654fe3b1d8be8aa92d3f1ef6983afb6fb819
+  20260213_111340.jpg: 4dc83881e5fda22c512508c3d63a5a2a8b81c226c6b3305c38c987127bf87e57
+  ... (26 more)
+
+Directory hash (all 31 images): 0637aab4f3a72afdff697a41a71e7de782332452909816febb4846589c71dff0
+
+Purpose: Verify input data integrity for reproducibility.
+         If someone re-runs with the same images, hashes must match.
+
+STATUS: PASS

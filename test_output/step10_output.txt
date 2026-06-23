@@ -1,0 +1,15 @@
+W0000 00:00:1771486188.453505    9888 face_landmarker_graph.cc:180] Sets FaceBlendshapesGraph acceleration to xnnpack by default.
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+W0000 00:00:1771486188.464785    1276 inference_feedback_manager.cc:121] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1771486188.473583    1052 inference_feedback_manager.cc:121] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+Scaled mesh by 373.707846: texturedMesh.obj -> step10_scaled.obj
+=== STEP 10: Apply Scaling to Output Mesh ===
+
+Scale factor:  373.707846
+Method:        auto_landmark
+Confidence:    1.00
+
+Input mesh:    test_output\step9_meshroom\texturedMesh.obj (181.3 KB)
+Scaled mesh:   test_output\step10_scaled.obj (181.5 KB)
+
+STATUS: PASS

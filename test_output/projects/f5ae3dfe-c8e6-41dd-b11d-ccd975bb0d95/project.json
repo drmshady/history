@@ -1,0 +1,12 @@
+{
+  "id": "f5ae3dfe-c8e6-41dd-b11d-ccd975bb0d95",
+  "name": "test_pipeline",
+  "version": "1.0",
+  "created_at": "2026-02-18T01:17:18.239867",
+  "modified_at": "2026-02-18T01:17:18.239867",
+  "project_dir": "e:\\new_scan\\test_output\\projects\\f5ae3dfe-c8e6-41dd-b11d-ccd975bb0d95",
+  "datasets": {},
+  "scale_calibration": null,
+  "current_result": {},
+  "previous_result": {}
+}

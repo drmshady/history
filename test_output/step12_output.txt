@@ -1,0 +1,16 @@
+Exported mesh: 20260219_103031_044070_resting.obj
+=== STEP 12: Export Mesh ===
+
+Session ID:    20260219_103031_044070
+Dataset label: resting
+Exported to:   test_output\step12_export\20260219_103031_044070_resting.obj
+
+Exported files:
+  20260219_103031_044070_resting.obj                 181.5 KB
+  20260219_103031_044070_resting_preview_3d.png      44.6 KB
+  20260219_103031_044070_resting_preview_front.png   37.4 KB
+  20260219_103031_044070_resting_preview_top.png     35.5 KB
+
+Naming convention: {session_id}_{label}.obj (no patient info)
+
+STATUS: PASS

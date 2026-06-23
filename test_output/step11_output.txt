@@ -1,0 +1,21 @@
+=== STEP 11: Mesh Stats ===
+
+Unscaled mesh (Meshroom output):
+  Vertices:     1727
+  Faces:        2431
+  Bounding box: 4.9710 x 4.2277 x 3.9100 (arbitrary units)
+  Watertight:   False
+  Has texture:  True
+
+Scaled mesh (mm units):
+  Vertices:     1727
+  Faces:        2431
+  Bounding box: 1857.7 x 1579.9 x 1461.2 mm
+  Watertight:   False
+
+Quality checks:
+  Vertex spread: median=749.5mm, 99th pct=1284.6mm from center
+  WARNING: NOT WATERTIGHT: mesh has holes/open boundaries (normal for face scans)
+  WARNING: OVERSIZED MESH: 1858mm max dimension - mesh likely includes background/body beyond just the face
+
+STATUS: PASS (with warnings)

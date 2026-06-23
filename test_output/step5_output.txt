@@ -1,0 +1,29 @@
+=== STEP 5: Pipeline Config & Presets ===
+
+  [DRAFT]
+    Meshroom --pipeline:  photogrammetryDraft
+    Essential overrides:  ['StructureFromMotion:useAutoTransform=False']
+    Seed:                 42
+    Force CPU:            False
+
+  [STANDARD]
+    Meshroom --pipeline:  (default photogrammetry)
+    Essential overrides:  ['StructureFromMotion:useAutoTransform=False']
+    Seed:                 42
+    Force CPU:            False
+
+  [HIGH]
+    Meshroom --pipeline:  (default photogrammetry)
+    Essential overrides:  ['StructureFromMotion:useAutoTransform=False']
+    Seed:                 42
+    Force CPU:            False
+
+Active config for this test run:
+  Preset:     draft
+  Pipeline:   photogrammetryDraft
+  Seed:       42
+  Force CPU:  False
+  GPU device: None
+  Max threads:None
+
+STATUS: PASS

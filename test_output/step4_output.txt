@@ -1,0 +1,9 @@
+=== STEP 4: GPU Detection ===
+
+  GPU Name:      NVIDIA GeForce RTX 4060 Ti
+  VRAM:          8188 MB
+  Driver:        591.86
+
+  Meshroom will use GPU-accelerated depth estimation.
+
+STATUS: PASS
